@@ -41,50 +41,122 @@ Address or describe the resolved problem or the change of file(s)
  * **Important:** Include the `*.meta` file(s) corresponding to your original file(s) (if changed)
  * Do not include any changes that have nothing to do with the commit's intent
 
+
 # Code conventions
 
 ## Order
 
-```
-acces_modifer const static type name
+```csharp
+[public|protected|private|internal]
+[abstract|virtual|override|sealed]
+static readonly [const] Name
 ```
 
 ## Variables & access modifiers
 
 ### Private members
 
-```
-_variableName;
-FunctionName();
+```csharp
+private Type _fieldName;
+
+[SerializedField]
+private Type serializedField;
 ```
 
 ### Protected members
 
-See private
-
-```
-_variableName;
-FunctionName;
+```csharp
+protected Type fieldName;
 ```
 
 ### Public members
 
-```
-variableName;
-FunctionName();
-```
-
-### Enum values
-
-```
-EnumValue
+```csharp
+public Type fieldName;
 ```
 
-## brackets
+### Static readonly fields
 
+```csharp
+static readonly StaticReadonlyField;
 ```
-function()
+
+### Methods
+
+```csharp
+MethodName()
+```
+
+### Properties
+
+```csharp
+PropertyName { get; set; }
+```
+
+### Events
+
+```csharp
+EventName
+```
+
+### Constants
+
+```csharp
+ConstantName
+```
+
+### Enums
+
+```csharp
+enum EnumName
 {
-    // Code
+	EnumValue1,
+	EnumValue2
+}
+```
+
+### Interfaces
+
+```csharp
+interface IName { }
+```
+
+### Types
+
+```csharp
+TypeName
+```
+### Namespace
+
+```csharp
+namespace NamespaceName.SubNamespace
+```
+
+### Local variables
+
+```csharp
+[var|Type] variableName;
+```
+
+### Parameters
+
+#### Method
+
+```csharp
+methodParameter
+```
+
+#### Type
+
+```csharp
+<TTypeParameter>
+```
+
+## Brackets
+
+```csharp
+keyword
+{
+	// Code
 }
 ```
