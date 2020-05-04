@@ -45,34 +45,46 @@ Address or describe the resolved problem or the change of file(s)
 
 ## Order
 
+```
 acces_modifer const static type name
+```
 
 ## Variables & access modifiers
 
 ### Private members
 
-// _variableName;
-// functionName();
+```
+_variableName;
+functionName();
+```
 
 ### Protected members
 
 See private
 
-// _variableName;
-// functionName;
+```
+_variableName;
+functionName;
+```
 
 ### Public members
 
-// variableName;
-// FunctionName();
+```
+variableName;
+FunctionName();
+```
 
 ### Enum values
 
+```
 EnumValue
+```
 
 ## brackets
 
-// function()
-// {
-//    // Code
-// }
+```
+function()
+{
+    // Code
+}
+```
