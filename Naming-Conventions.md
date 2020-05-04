@@ -40,3 +40,28 @@ Address or describe the resolved problem or the change of file(s)
 
  * **Important:** Include the `*.meta` file(s) corresponding to your original file(s) (if changed)
  * Do not include any changes that have nothing to do with the commit's intent
+
+# Code conventions
+
+## Variables & access modifiers
+
+private variables: _memberName
+protected variables: _memberName
+public variables: memberName
+
+private functions: functionName()
+protected functions: functionName()
+public functions: FunctionName()
+
+enum values:
+enum *enum*
+{
+    EnumValue,
+}
+
+## brackets
+
+function()
+{
+    // Code
+}
