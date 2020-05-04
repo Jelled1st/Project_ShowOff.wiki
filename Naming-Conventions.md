@@ -43,21 +43,31 @@ Address or describe the resolved problem or the change of file(s)
 
 # Code conventions
 
+## Order
+
+acces_modifers const static type name
+
 ## Variables & access modifiers
 
-private variables: _memberName
-protected variables: _memberName
-public variables: memberName
+### Private members
 
-private functions: functionName()
-protected functions: functionName()
-public functions: FunctionName()
+ _variableName;
+functionName();
 
-enum values:
-enum *enum*
-{
-    EnumValue,
-}
+### Protected members
+
+See private
+_variableName;
+functionName;
+
+### Public members
+
+variableName;
+FunctionName();
+
+### Enum values
+
+EnumValue
 
 ## brackets
 
