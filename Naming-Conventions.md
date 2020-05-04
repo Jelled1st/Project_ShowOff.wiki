@@ -51,24 +51,20 @@ acces_modifer const static type name
 
 ### Private members
 
- _variableName;
-
-functionName();
+// _variableName;
+// functionName();
 
 ### Protected members
 
 See private
 
-
-_variableName;
-
-functionName;
+// _variableName;
+// functionName;
 
 ### Public members
 
-variableName;
-
-FunctionName();
+// variableName;
+// FunctionName();
 
 ### Enum values
 
@@ -76,10 +72,7 @@ EnumValue
 
 ## brackets
 
-function()
-
-{
-
-    // Code
-
-}
+// function()
+// {
+//    // Code
+// }
