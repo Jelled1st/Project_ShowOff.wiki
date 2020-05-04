@@ -45,7 +45,7 @@ Address or describe the resolved problem or the change of file(s)
 
 ## Order
 
-acces_modifers const static type name
+acces_modifer const static type name
 
 ## Variables & access modifiers
 
