@@ -55,7 +55,7 @@ acces_modifer const static type name
 
 ```
 _variableName;
-functionName();
+FunctionName();
 ```
 
 ### Protected members
@@ -64,7 +64,7 @@ See private
 
 ```
 _variableName;
-functionName;
+FunctionName;
 ```
 
 ### Public members
