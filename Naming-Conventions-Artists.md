@@ -44,6 +44,8 @@ _These go at the start of every file._
 
 `shdr_` for all (custom) shaders
 
+`prefab_` for all prefab assets
+
 ### Texture Suffixes
 
 _These are the suffixes used to identify each type of texture map and go at the end of every texture's name. These are the standard suffixes in Substance Painter's Unity 5 preset already_
