@@ -7,7 +7,7 @@
 
 #### `[ADD]`
 
-Use if file(s) were added
+Use if file(s) or new functionality was added
 
 #### `[CHANGE]`
 
@@ -60,13 +60,13 @@ static readonly [const] Name
 private Type _fieldName;
 
 [SerializedField]
-private Type serializedField;
+private Type _serializedField;
 ```
 
 ### Protected members
 
 ```csharp
-protected Type fieldName;
+protected Type _fieldName;
 ```
 
 ### Public members
