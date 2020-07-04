@@ -7,15 +7,14 @@
 
 _All art assets will go inside the top-level `\Assets` folder with the following structure:_
 
-`Assets\Animations` for all animations and animation controllers, use subfolders for individual assets or asset groups
-
 `Assets\ExampleAssets` this is the example asset folder that came with the LWRP build, don't touch this except for reference
 
-`Assets\Materials` this is where non mesh specific or universal materials go like skyboxes, effects, generic materials etc.
+`Assets\Materials` this is where non mesh specific materials and shaders will go.
 
-`Assets\Models` this is where all meshes and their respective materials will go using subfolders for every individual asset or asset group. Every subfolder **has** to contain a `textures` folder which will contain textures and their respective materials
+`Assets\Sprites` for all sprites
 
-`Assets\Sprites` this is where non asset specific or universal textures and sprites will go like UI buttons, logos, icons etc. It's the texture equivalent to Assets\Materials
+`Assets\Models` this is where all meshes and their respective materials will go using subfolders for every individual asset or asset group. Every subfolder also contains the materials and animations specific to the asset
+
 
 ### Non Art Specific
 
